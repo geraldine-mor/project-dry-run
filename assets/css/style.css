@@ -25,6 +25,9 @@ header {
     z-index: 99;
     width: 100%;
     box-shadow: 0 2px 2px #252525;
+    display: flex;
+    gap: 20px;
+    align-items: center;
 }
 
 header a {
@@ -51,10 +54,35 @@ h1 {
 .active {
     border-bottom: 1px solid lightgray;
 }
+
+/*Navbar styles with dropdown*/
+nav {
+    position: absolute;
+    background-color: #3a3a3a;
+    width: 100%;
+    left: 0;
+    padding: 0 1rem;
+    box-shadow: 0 2px 2px #252525;
+    display: none;
+    top: 100%;
+}
+
+#nav-toggle:checked~nav {
+    display: block;
+}
+
+#nav-toggle {
+    display: none;
+}
+
+.nav-toggle-label {
+    font-size: 2rem;
+}
 /*Main Content*/
 main {
     background-color: mediumturquoise;
     flex: 1 0 auto;
+    margin-top: 92px;
 }
 
 /*Footer*/
