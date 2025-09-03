@@ -5,6 +5,14 @@
    box-sizing: border-box; 
 }
 
+/*General body styles*/
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: lightgray;
+}
+
 /*Header*/
 header {
     background-color: #3a3a3a;
@@ -13,6 +21,7 @@ header {
 /*Main Content*/
 main {
     background-color: mediumturquoise;
+    flex: 1 0 auto;
 }
 
 /*Footer*/
