@@ -35,9 +35,22 @@ header a {
 h1 {
     font-family: "Michroma", sans-serif;
     letter-spacing: 2px;
-    color: lightgray;
+    color: #b9c5c0;
 }
 
+#menu {
+    font-size: 110%;
+    letter-spacing: 1px;
+    list-style-type: none;
+}
+
+#menu > li {
+    margin-bottom: 4px;
+}
+
+.active {
+    border-bottom: 1px solid lightgray;
+}
 /*Main Content*/
 main {
     background-color: mediumturquoise;
