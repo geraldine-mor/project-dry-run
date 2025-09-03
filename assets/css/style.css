@@ -19,16 +19,23 @@ body {
 
 /*Header*/
 header {
-    background-color: #2f4f4f;
+    background-color: #3a3a3a;
     padding: 0 1rem;
     position: fixed;
     z-index: 99;
     width: 100%;
-    box-shadow: 0 2px 2px #000000;
+    box-shadow: 0 2px 2px #252525;
+}
+
+header a {
+    text-decoration: none;
+    color: inherit;
 }
 
 h1 {
     font-family: "Michroma", sans-serif;
+    letter-spacing: 2px;
+    color: lightgray;
 }
 
 /*Main Content*/
