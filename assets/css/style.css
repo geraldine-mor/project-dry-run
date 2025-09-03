@@ -14,11 +14,16 @@ body {
     display: flex;
     flex-direction: column;
     color: lightgray;
+    font-family: "Quicksand", sans-serif;
 }
 
 /*Header*/
 header {
     background-color: #3a3a3a;
+}
+
+h1 {
+    font-family: "Michroma", sans-serif;
 }
 
 /*Main Content*/
